@@ -162,6 +162,14 @@ own schema.
 - Nothing here is legal advice. Some things genuinely have no offline answer; the Playbook
   section names them rather than pretending otherwise.
 
+## Dependencies per platform
+
+Use: any current browser on Linux, macOS or Windows, nothing to install. The data is fetched,
+so a local copy has to be served: `python3 -m http.server`, then http://localhost:8000/.
+That and the checks in `tools/` need only Python 3 and its standard library. Fedora and
+Debian/Ubuntu ship it; on a Mac `brew install python`, on Windows
+`winget install --id Python.Python.3.13` (and `py` in place of `python3` there).
+
 ## Licensing
 
 **Mine — GNU Affero General Public License v3.0 or later.** Everything in this
