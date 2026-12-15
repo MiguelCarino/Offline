@@ -10,6 +10,7 @@
 
 const I18N = {
     es: {
+        "JavaScript licence information": "Información de licencias de JavaScript",
         "2 pages": "2 páginas",   // grablist.json size of the printed runbook
         // Playbook maintenance rhythm (data/playbook.json cadence.every)
         "annually": "anual",
@@ -340,6 +341,7 @@ const I18N = {
         'Close': 'Cerrar',
     },
     'pt-BR': {
+        "JavaScript licence information": "Informações de licença do JavaScript",
         "2 pages": "2 páginas",   // grablist.json size of the printed runbook
         // Playbook maintenance rhythm (data/playbook.json cadence.every)
         "annually": "anual",
@@ -670,6 +672,7 @@ const I18N = {
         'Close': 'Fechar',
     },
     ja: {
+        "JavaScript licence information": "JavaScriptのライセンス情報",
         "2 pages": "2ページ",   // grablist.json size of the printed runbook
         // Playbook maintenance rhythm (data/playbook.json cadence.every)
         "annually": "年1回",
@@ -1000,6 +1003,7 @@ const I18N = {
         'Close': '閉じる',
     },
     ru: {
+        "JavaScript licence information": "Сведения о лицензиях JavaScript",
         "2 pages": "2 страницы",   // grablist.json size of the printed runbook
         // Playbook maintenance rhythm (data/playbook.json cadence.every)
         "annually": "ежегодно",
