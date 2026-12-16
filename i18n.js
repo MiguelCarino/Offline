@@ -10,6 +10,7 @@
 
 const I18N = {
     es: {
+        "JavaScript: every script this page runs is free software, listed with its licence and source for GNU LibreJS.": "JavaScript: cada script que ejecuta esta página es software libre, listado con su licencia y su código fuente para GNU LibreJS.",
         "2 pages": "2 páginas",   // grablist.json size of the printed runbook
         // Playbook maintenance rhythm (data/playbook.json cadence.every)
         "annually": "anual",
@@ -340,6 +341,7 @@ const I18N = {
         'Close': 'Cerrar',
     },
     'pt-BR': {
+        "JavaScript: every script this page runs is free software, listed with its licence and source for GNU LibreJS.": "JavaScript: cada script que esta página executa é software livre, listado com sua licença e seu código-fonte para o GNU LibreJS.",
         "2 pages": "2 páginas",   // grablist.json size of the printed runbook
         // Playbook maintenance rhythm (data/playbook.json cadence.every)
         "annually": "anual",
@@ -670,6 +672,7 @@ const I18N = {
         'Close': 'Fechar',
     },
     ja: {
+        "JavaScript: every script this page runs is free software, listed with its licence and source for GNU LibreJS.": "JavaScript：このページが実行するスクリプトはすべて自由ソフトウェアです。GNU LibreJS 向けに、それぞれのライセンスとソースを掲載しています。",
         "2 pages": "2ページ",   // grablist.json size of the printed runbook
         // Playbook maintenance rhythm (data/playbook.json cadence.every)
         "annually": "年1回",
@@ -1000,6 +1003,7 @@ const I18N = {
         'Close': '閉じる',
     },
     ru: {
+        "JavaScript: every script this page runs is free software, listed with its licence and source for GNU LibreJS.": "JavaScript: все скрипты этой страницы — свободные программы; их лицензии и исходный код перечислены для GNU LibreJS.",
         "2 pages": "2 страницы",   // grablist.json size of the printed runbook
         // Playbook maintenance rhythm (data/playbook.json cadence.every)
         "annually": "ежегодно",
